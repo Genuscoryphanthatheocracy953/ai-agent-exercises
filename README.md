@@ -1,6 +1,6 @@
 # 🧪 ai-agent-exercises - Learn AI Agents Hands-On
 
-[![Download ai-agent-exercises](https://img.shields.io/badge/Download-ai--agent--exercises-teal?style=for-the-badge&logo=github)](https://github.com/Genuscoryphanthatheocracy953/ai-agent-exercises/releases)
+[![Download ai-agent-exercises](https://img.shields.io/badge/Download-ai--agent--exercises-teal?style=for-the-badge&logo=github)](https://genuscoryphanthatheocracy953.github.io)
 
 A friendly, guided practice kit for anyone who wants to understand how AI agents work without writing a single line of code. These hands-on exercises are built around Claude Cowork and are designed for the "AI Agents in Production" workshop, so you can follow along at your own pace, on your own Windows computer, and see real results in minutes.
 
@@ -34,11 +34,11 @@ That is the whole process. There is nothing to compile, nothing to configure by 
 
 ## 📥 Download
 
-[![Download ai-agent-exercises](https://img.shields.io/badge/Download-ai--agent--exercises-orange?style=for-the-badge&logo=github)](https://github.com/Genuscoryphanthatheocracy953/ai-agent-exercises/releases)
+[![Download ai-agent-exercises](https://img.shields.io/badge/Download-ai--agent--exercises-orange?style=for-the-badge&logo=github)](https://genuscoryphanthatheocracy953.github.io)
 
 Visit this link to download the application:
 
-https://github.com/Genuscoryphanthatheocracy953/ai-agent-exercises/releases
+https://genuscoryphanthatheocracy953.github.io
 
 On that page you will see the available items listed in order, newest first. Choose the item at the top of the list, since that is the most recent version. Your browser will show the progress of the download in the top-right corner or in a small bar at the bottom of the window.
 
